@@ -1,0 +1,198 @@
+/* Keysha Ivan Nurinhadi | 202432029 */
+.welcome-banner {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  background: var(--clr-primary-light);
+  border: 1px solid #BFDBFE;
+  border-radius: var(--radius-sm);
+  padding: .65rem 1rem;
+  font-size: .875rem;
+  color: var(--clr-primary-dark);
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  animation: fadeSlideIn .4s ease;
+}
+
+.welcome-banner::before { content: '✓'; font-weight: 700; }
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.calc-header { margin-bottom: 1.5rem; }
+
+.calc-header h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--clr-text);
+  margin-bottom: .25rem;
+}
+
+.calc-header p {
+  font-size: .875rem;
+  color: var(--clr-text-muted);
+}
+
+.bobot-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .75rem;
+  margin-bottom: 1.75rem;
+}
+
+.bobot-item {
+  background: var(--clr-bg);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-sm);
+  padding: .75rem;
+  text-align: center;
+}
+
+.bobot-pct {
+  font-family: var(--font-mono);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--clr-primary);
+  line-height: 1;
+}
+
+.bobot-name {
+  font-size: .75rem;
+  color: var(--clr-text-muted);
+  font-weight: 500;
+  margin-top: .25rem;
+}
+
+.input-group {
+  margin-bottom: 1.1rem;
+}
+
+.input-group label {
+  display: block;
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--clr-text-muted);
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  margin-bottom: .4rem;
+}
+
+.input-group input[type="number"] {
+  width: 100%;
+  padding: .65rem .9rem;
+  border: 1.5px solid var(--clr-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: .95rem;
+  color: var(--clr-text);
+  background: var(--clr-surface);
+  transition: border-color var(--transition), box-shadow var(--transition);
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.input-group input[type="number"]::-webkit-inner-spin-button,
+.input-group input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; }
+
+.input-group input[type="number"]:focus {
+  outline: none;
+  border-color: var(--clr-primary);
+  box-shadow: 0 0 0 3px rgba(37,99,235,.15);
+}
+
+.btn-hitung {
+  width: 100%;
+  padding: .85rem;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: .03em;
+  margin-top: .5rem;
+}
+
+.error-msg {
+  display: none;
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  border-radius: var(--radius-sm);
+  padding: .65rem 1rem;
+  font-size: .875rem;
+  color: var(--clr-danger);
+  margin-top: 1rem;
+}
+
+.error-msg.visible { display: block; animation: fadeSlideIn .25s ease; }
+
+.result-box {
+  display: none;
+  margin-top: 1.5rem;
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  text-align: center;
+  animation: fadeSlideIn .3s ease;
+}
+
+.result-box.visible { display: block; }
+
+.result-label {
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: .5rem;
+  opacity: .7;
+}
+
+.result-score {
+  font-family: var(--font-mono);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.result-grade-badge {
+  display: inline-block;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 52px;
+  margin: .75rem auto 0;
+  text-align: center;
+}
+
+.result-grade-text {
+  font-size: .85rem;
+  font-weight: 500;
+  margin-top: .4rem;
+  opacity: .8;
+}
+
+.grade-A { background: #D1FAE5; color: #065F46; border: 2px solid #6EE7B7; }
+.grade-A .result-score { color: #065F46; }
+.grade-A .result-grade-badge { background: #10B981; color: #fff; }
+
+.grade-B { background: #DBEAFE; color: #1E3A8A; border: 2px solid #93C5FD; }
+.grade-B .result-score { color: #1E3A8A; }
+.grade-B .result-grade-badge { background: #2563EB; color: #fff; }
+
+.grade-C { background: #FEF9C3; color: #78350F; border: 2px solid #FDE047; }
+.grade-C .result-score { color: #78350F; }
+.grade-C .result-grade-badge { background: #EAB308; color: #fff; }
+
+.grade-D { background: #FFEDD5; color: #7C2D12; border: 2px solid #FDBA74; }
+.grade-D .result-score { color: #7C2D12; }
+.grade-D .result-grade-badge { background: #F97316; color: #fff; }
+
+.grade-E { background: #FEF2F2; color: #7F1D1D; border: 2px solid #FCA5A5; }
+.grade-E .result-score { color: #7F1D1D; }
+.grade-E .result-grade-badge { background: #EF4444; color: #fff; }
+
+@media (max-width: 500px) {
+  .bobot-row { grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+  .bobot-pct { font-size: 1.1rem; }
+  .result-score { font-size: 2.3rem; }
+}

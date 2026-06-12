@@ -1,0 +1,162 @@
+/* Keysha Ivan Nurinhadi | 202432029 */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #EFF6FF 0%, #F0FDFA 100%);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-avatar {
+  flex-shrink: 0;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--clr-primary);
+  box-shadow: 0 0 0 5px var(--clr-primary-light);
+  transition: transform var(--transition);
+}
+
+.hero-avatar:hover { transform: scale(1.05); }
+
+.hero-avatar-placeholder {
+  flex-shrink: 0;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--clr-primary), var(--clr-accent));
+  border: 3px solid var(--clr-primary);
+  box-shadow: 0 0 0 5px var(--clr-primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -.05em;
+}
+
+.hero-info { flex: 1; }
+
+.hero-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--clr-text);
+  line-height: 1.2;
+  margin-bottom: .25rem;
+}
+
+.hero-meta {
+  font-size: .83rem;
+  color: var(--clr-text-muted);
+  font-family: var(--font-mono);
+  margin-bottom: .75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem .9rem;
+}
+
+.hero-nim { color: var(--clr-primary); font-weight: 700; }
+
+.hero-bio {
+  font-size: .9rem;
+  color: var(--clr-text-muted);
+  line-height: 1.7;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .75rem;
+}
+
+.skill-tag {
+  padding: .3rem .85rem;
+  border-radius: 999px;
+  font-size: .8rem;
+  font-weight: 600;
+  border: 1.5px solid transparent;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.skill-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.skill-html  { background: #FEF3C7; color: #92400E; border-color: #FDE68A; }
+.skill-css   { background: #EDE9FE; color: #5B21B6; border-color: #DDD6FE; }
+.skill-js    { background: #FEF9C3; color: #78350F; border-color: #FEF08A; }
+.skill-php   { background: #E0E7FF; color: #3730A3; border-color: #C7D2FE; }
+.skill-git   { background: #FFE4E6; color: #9F1239; border-color: #FECDD3; }
+.skill-db    { background: #DCFCE7; color: #14532D; border-color: #BBF7D0; }
+.skill-figma { background: #FDF4FF; color: #7E22CE; border-color: #E9D5FF; }
+
+.harapan-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: .75rem;
+}
+
+.harapan-item {
+  display: flex;
+  gap: .9rem;
+  align-items: flex-start;
+}
+
+.harapan-dot {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--clr-primary-light);
+  color: var(--clr-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: .75rem;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  margin-top: .1rem;
+}
+
+.harapan-text strong {
+  display: block;
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--clr-text);
+  margin-bottom: .15rem;
+}
+
+.harapan-text p {
+  font-size: .85rem;
+  color: var(--clr-text-muted);
+  line-height: 1.6;
+}
+
+.cards-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+@media (max-width: 600px) {
+  .hero { flex-direction: column; text-align: center; padding: 1.5rem 1.25rem; }
+  .hero-meta { justify-content: center; }
+  .skills-grid { justify-content: center; }
+  .cards-row { grid-template-columns: 1fr; }
+  .hero-name { font-size: 1.35rem; }
+}
+
+@media (max-width: 500px) {
+  .hero-avatar, .hero-avatar-placeholder { width: 80px; height: 80px; font-size: 1.6rem; }
+}
