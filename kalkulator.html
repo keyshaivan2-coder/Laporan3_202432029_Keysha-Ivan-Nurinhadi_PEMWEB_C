@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!-- Keysha Ivan Nurinhadi | 202432029 -->
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalkulator Nilai — Portofolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="kalkulator.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="laprak3.html" class="nav-brand">portofolio.mahasiswa/ITPLN</a>
+      <ul class="nav-links">
+        <li><a href="laprak3.html">Tentang Saya</a></li>
+        <li><a href="kalkulator.html" class="active">Kalkulator Nilai</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <div id="welcomeBanner" class="welcome-banner" style="display:none;">
+      Halaman siap. Masukkan nilai kamu untuk memulai perhitungan.
+    </div>
+
+    <div class="card">
+      <div class="calc-header">
+        <h1>Kalkulator Nilai Akhir</h1>
+        <p>Masukkan tiga komponen nilai untuk menghitung nilai akhir dan grade.</p>
+      </div>
+
+      <div class="bobot-row">
+        <div class="bobot-item">
+          <div class="bobot-pct">30%</div>
+          <div class="bobot-name">Tugas</div>
+        </div>
+        <div class="bobot-item">
+          <div class="bobot-pct">30%</div>
+          <div class="bobot-name">UTS</div>
+        </div>
+        <div class="bobot-item">
+          <div class="bobot-pct">40%</div>
+          <div class="bobot-name">UAS</div>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label for="nilaiTugas">Nilai Tugas</label>
+        <input type="number" id="nilaiTugas" placeholder="Contoh: 85" min="0" max="100" />
+      </div>
+      <div class="input-group">
+        <label for="nilaiUTS">Nilai UTS</label>
+        <input type="number" id="nilaiUTS" placeholder="Contoh: 78" min="0" max="100" />
+      </div>
+      <div class="input-group">
+        <label for="nilaiUAS">Nilai UAS</label>
+        <input type="number" id="nilaiUAS" placeholder="Contoh: 80" min="0" max="100" />
+      </div>
+
+      <button id="btnHitung" class="btn btn-primary btn-hitung">Hitung</button>
+
+      <div id="errorMsg" class="error-msg"></div>
+
+      <div id="resultBox" class="result-box">
+        <p class="result-label">Nilai Akhir</p>
+        <div id="resultScore" class="result-score"></div>
+        <div id="resultGrade" class="result-grade-badge"></div>
+        <p id="resultGradeText" class="result-grade-text"></p>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="kalkulator.js"></script>
+</body>
+</html>
